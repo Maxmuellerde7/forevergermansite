@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Account",
+    "questions": [
+      {
+        "question": "I forgot my password",
+        "answer": "Open Log in and tap “Forgot password?”. Type your email and we send you a link. Tap the green button in that email and choose a new password."
+      },
+      {
+        "question": "How do I delete my account?",
+        "answer": "Open Account, scroll to the bottom and tap “Delete my account”. Confirm once. Your study data and settings are deleted for good and you cannot get them back."
+      },
+      {
+        "question": "I did not get the confirmation email",
+        "answer": "Look in Spam or Promotions first. Then tap “Resend” on the Check your inbox page (it works after a short wait). Also check that your email address has no typing mistake."
+      }
+    ]
+  },
+  {
+    "title": "Learning",
+    "questions": [
+      {
+        "question": "How do I change my level?",
+        "answer": "Open Account and find “My German level”. Pick your level there. Your courses and tests follow it."
+      },
+      {
+        "question": "Where are my saved words?",
+        "answer": "Tap the heart on a word or a video to save it. Open Favorites on the Home page to see everything you saved."
+      }
+    ]
+  },
+  {
+    "title": "Reminders",
+    "questions": [
+      {
+        "question": "How do I turn on reminders?",
+        "answer": "Open Account, go to Notifications and switch on “Daily reminder”. Tap the time to choose when it should ring. If nothing rings, allow notifications for ForeverGerman in your phone settings."
+      }
+    ]
+  }
+]

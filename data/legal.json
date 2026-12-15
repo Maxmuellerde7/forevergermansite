@@ -1,0 +1,132 @@
+{
+  "updated": "December 2026",
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "ForeverGerman helps you learn German with lessons, audios, practice tests and study tools. This page explains in simple words what information the app uses and why.",
+    "sections": [
+      {
+        "heading": "What we collect",
+        "bullets": [
+          "Account details: your name, your email address and the avatar you choose. Your password is handled by our sign-in service and we cannot read it.",
+          "Learning data: your study time, daily streak and attendance, your level, favourite items, video progress and the scores of your reading, writing and listening practice.",
+          "Settings: your goal, dark mode, text size, skip time and notification choices."
+        ]
+      },
+      {
+        "heading": "How we use it",
+        "bullets": [
+          "To create your account and keep you signed in.",
+          "To save your progress so you can continue on the same account.",
+          "To show your streak, study charts, badges and results.",
+          "To send the reminders you switch on (see Notifications below).",
+          "To fix problems and make the app better."
+        ]
+      },
+      {
+        "heading": "Where your data is kept",
+        "paragraphs": [
+          "Your account and progress are stored securely with our service provider (Supabase). Some things stay only on your phone, for example downloaded lessons and your app settings.",
+          "Emails such as sign-up confirmation and password reset are sent through an email service on our behalf."
+        ]
+      },
+      {
+        "heading": "Notifications",
+        "paragraphs": [
+          "Daily reminder, Streak alert and New lessons are set on your phone. You can turn each of them off in Account, or in your phone settings, at any time."
+        ]
+      },
+      {
+        "heading": "We do not sell your data",
+        "paragraphs": [
+          "We do not sell your personal information. We share it only with the service providers that help us run the app, and only when the law requires it."
+        ]
+      },
+      {
+        "heading": "Your choices",
+        "bullets": [
+          "You can change your name, avatar and settings in Account.",
+          "You can change your password from Account > Change password.",
+          "You can delete your account at any time from Account > Delete my account. This permanently removes your account, streak, study time, scores and settings from our servers."
+        ]
+      },
+      {
+        "heading": "Children",
+        "paragraphs": [
+          "ForeverGerman is for students. If you are young, please use the app with the knowledge of a parent or guardian."
+        ]
+      },
+      {
+        "heading": "Changes to this policy",
+        "paragraphs": [
+          "We may update this policy when the app changes. The date at the top shows when it was last updated (December 2026)."
+        ]
+      },
+      {
+        "heading": "Contact us",
+        "paragraphs": [
+          "A support email address will be added here very soon. Until then, please use the Contact support option in the app once it is available."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "intro": "By creating an account or using ForeverGerman you agree to these simple terms. If you do not agree, please do not use the app.",
+    "sections": [
+      {
+        "heading": "Using the app",
+        "bullets": [
+          "ForeverGerman is for your own learning. Please use it for study and in a respectful way.",
+          "Keep your sign-in details private and do not share your account with others.",
+          "Give correct information when you sign up."
+        ]
+      },
+      {
+        "heading": "Our content",
+        "paragraphs": [
+          "The lessons, videos, audios, tests, texts, pictures and design in ForeverGerman belong to ForeverGerman or its content partners and are protected by copyright.",
+          "You may use them inside the app for your own learning. You may not copy, record, re-upload, sell or share them in any other way without our written permission."
+        ]
+      },
+      {
+        "heading": "What you must not do",
+        "bullets": [
+          "Do not try to break, hack or overload the app or its services.",
+          "Do not copy or download content in ways the app does not allow.",
+          "Do not use the app for anything illegal or harmful."
+        ]
+      },
+      {
+        "heading": "Learning results",
+        "paragraphs": [
+          "We try to make every lesson and test accurate, but we cannot promise a particular exam result or grade. Practice tests are for practice only and are not official exams."
+        ]
+      },
+      {
+        "heading": "Paid features",
+        "paragraphs": [
+          "Some features may become paid in the future. If that happens, the price and what you get will be clearly shown before you pay."
+        ]
+      },
+      {
+        "heading": "Your account",
+        "paragraphs": [
+          "You can stop using the app at any time. We may pause or close an account that breaks these terms. You can delete your account yourself from Account > Delete my account (see the Privacy Policy)."
+        ]
+      },
+      {
+        "heading": "Availability and changes",
+        "paragraphs": [
+          "We may add, change or remove features and content. The app is provided as it is, and we cannot promise it will always work without breaks or errors. To the extent the law allows, ForeverGerman is not responsible for losses from using the app.",
+          "We may update these terms from time to time. The date at the top shows the latest version (December 2026). Using the app after a change means you accept the new terms."
+        ]
+      },
+      {
+        "heading": "Contact us",
+        "paragraphs": [
+          "A support email address will be added here very soon. Until then, please use the Contact support option in the app once it is available."
+        ]
+      }
+    ]
+  }
+}
